@@ -1,6 +1,6 @@
 ---
 pagetitle: "Alexa Mousley — Developmental Neuroscientist, University of Cambridge"
-description-meta: "Alexa Mousley is a developmental neuroscientist at the University of Cambridge studying how brain networks form, refine, and reorganise across the human lifespan."
+description-meta: "Alexa Mousley is a developmental neuroscientist at the University of Cambridge studying how structural brain architecture develops across the human lifespan."
 toc: false
 page-layout: article
 ---
