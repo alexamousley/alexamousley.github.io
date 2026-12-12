@@ -17,11 +17,13 @@ I work with students at all stages from secondary school through graduate level.
 
 Providing professional and personal mentorship for graduate students across the UK as part of the [BNA Scholars Programme](https://www.bna.org.uk/).
 
-### Co-supervisor — Master's student, University of Cambridge 
+### Co-supervisor — Master's students, University of Cambridge 
 
-*October 2025 – present*
+*October 2026 – present*
 
-**David Osten** — *Title TBD*
+**Ataya Ombima** — *Title TBD*
+
+*October 2025 – October 2026*
 
 **Halid Oguz Serce** — *Mapping longitudinal changes in structural networks using generative network modelling.*
 
@@ -29,23 +31,25 @@ Providing professional and personal mentorship for graduate students across the 
 
 *June 2023 – present*
 
-Through [Lumiere](https://www.lumiere-education.com/), I create individualised research syllabi and teach weekly one-on-one sessions for high-school students worldwide. I have mentored 14 students across the USA, India, China, Qatar, Australia, and Albania.
+Through [Lumiere](https://www.lumiere-education.com/), I create individualised research syllabi and teach weekly one-on-one sessions for high-school students worldwide. I have mentored 16 students across the USA, India, China, Qatar, Australia, and Albania.
 
 Mentee project topics include:
-
-- Movement and neurodevelopment
-- Impact of stress on neurobiology
-- Brain tumor location and functional connectivity
-- Adolescent brain development and addiction
-- Neural resilience and the development of Alzheimer's disease
-- Depression and anxiety in adolescence
-- The gut-brain axis and mental health interventions *(resulting in an accepted manuscript in The National Journal of High School Science)*
-- Brain tumours and brain connectivity
-- Motivation in human behaviour
-- Whole-brain network organisation and psychiatric disorders
-- Transdiagnostic mental health patterns in brain networks
-- Ageing, memory, and Alzheimer's
-- Neuroplasticity and addiction
+- Undergraduate (USA) interested in brain tumour location and brain connectivity *(published in The American Journal of Student Research)*
+- Undergraduate (USA) interested in neural plasticity and the gut microbiome
+- 12th grader (India) interested in neural resilience and the development of Alzheimer’s disease 
+- 12th grader (India) interested in depression and anxiety in adolescence
+- 12th grader (USA) interested in the gut-brain axis and mental health interventions (published in The National Journal of High School Science)*
+- 11th grader (Qatar) interested in cognitive training and neuroplasticity
+- 11th grader (USA) interested in brain tumours and brain connectivity
+- 11th grader (Qatar) interested in motivation in human behaviour
+- 10th grader (Australia) interested in neurodevelopment of movement
+- 10th grader (Australia) interested in exercise and memory consolidation
+- 10th grader (USA) interested in neurobiological stress and plasticity
+- 10th grader (USA) interested in adolescent brain development and addiction
+- 10th grader (USA) interested in whole-brain network organisation and psychiatric disorders
+- 10th grader (China) interested in transdiagnostic mental health patterns in brain networks (published in The National Journal of High School Science)*
+- 10th grader (Albania) interested in ageing, memory, and Alzheimer’s
+- 10th grader (USA) interested in neuroplasticity and addition
 
 ## Lab training & workshops
 

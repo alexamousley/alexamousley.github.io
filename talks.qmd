@@ -10,12 +10,18 @@ toc-title: "By year"
 Invited talks are marked with **★**.
 
 ## Upcoming
+::: {.talk-entry .invited}
+[★]{.label}
+[Topological Turning Points Across the Human Lifespan]{.talk-title}
+[The American Academy of Neurology Annual Meeting · Washington, D.C., USA · May 2027]{.venue}
+:::
+
+## 2026
 ::: {.talk-entry}
 [Wired resilience: Adversity shapes genetic and mental health signature in the brain]{.talk-title}
 [WLTS, Cambridge Mind and Brain Institute · Cambridge, UK · November 2026]{.venue}
 :::
 
-## 2026
 ::: {.talk-entry .invited}
 [★]{.label}
 [Structural rewiring: Health, adversity, and resilience in the developing brain]{.talk-title}
