@@ -38,7 +38,7 @@ Mentee project topics include:
 - Undergraduate (USA) interested in neural plasticity and the gut microbiome
 - 12th grader (India) interested in neural resilience and the development of Alzheimer’s disease 
 - 12th grader (India) interested in depression and anxiety in adolescence
-- 12th grader (USA) interested in the gut-brain axis and mental health interventions (published in The National Journal of High School Science)*
+- 12th grader (USA) interested in the gut-brain axis and mental health interventions *(published in The National Journal of High School Science)*
 - 11th grader (Qatar) interested in cognitive training and neuroplasticity
 - 11th grader (USA) interested in brain tumours and brain connectivity
 - 11th grader (Qatar) interested in motivation in human behaviour
@@ -47,7 +47,7 @@ Mentee project topics include:
 - 10th grader (USA) interested in neurobiological stress and plasticity
 - 10th grader (USA) interested in adolescent brain development and addiction
 - 10th grader (USA) interested in whole-brain network organisation and psychiatric disorders
-- 10th grader (China) interested in transdiagnostic mental health patterns in brain networks (published in The National Journal of High School Science)*
+- 10th grader (China) interested in transdiagnostic mental health patterns in brain networks *(published in The National Journal of High School Science)*
 - 10th grader (Albania) interested in ageing, memory, and Alzheimer’s
 - 10th grader (USA) interested in neuroplasticity and addition
 
