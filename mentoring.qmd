@@ -9,8 +9,6 @@ toc-title: "On this page"
 
 I work with students at all stages from secondary school through graduate level.
 
-## Current
-
 ### Mentor — British Neuroscience Association Scholars Programme 
 
 *April 2026 – present*
@@ -34,6 +32,7 @@ Providing professional and personal mentorship for graduate students across the 
 Through [Lumiere](https://www.lumiere-education.com/), I create individualised research syllabi and teach weekly one-on-one sessions for high-school students worldwide. I have mentored 16 students across the USA, India, China, Qatar, Australia, and Albania.
 
 Mentee project topics include:
+
 - Undergraduate (USA) interested in brain tumour location and brain connectivity *(published in The American Journal of Student Research)*
 - Undergraduate (USA) interested in neural plasticity and the gut microbiome
 - 12th grader (India) interested in neural resilience and the development of Alzheimer’s disease 
