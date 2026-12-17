@@ -22,7 +22,7 @@ Postdoctoral Research Associate
 [4D Lab](https://www.astlelab.com/), [Department of Psychiatry](https://www.psychiatry.cam.ac.uk/) · [University of Cambridge](https://www.cam.ac.uk/)
 :::
 
-I'm a developmental neuroscientist studying how the brain's structural how structural brain architecture develops across the human lifespan.
+I'm a developmental neuroscientist studying how structural brain architecture develops across the human lifespan.
 
 ::: {.social-row}
 [{{< fa envelope >}} Email](mailto:alexa.mousley@mrc-cbu.cam.ac.uk)
